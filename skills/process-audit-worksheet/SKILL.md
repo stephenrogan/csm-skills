@@ -63,7 +63,7 @@ The instinct is to classify too many steps as HUMAN. For each HUMAN classificati
 | Time on HUMAN steps | Sum of estimated time for all HUMAN-classified steps |
 | Time reclamation potential | Time currently spent by humans on AGENT-classified steps |
 
-**Typical results:** Most CS processes are 60-80% AGENT-classifiable. That means 60-80% of the time a CSM spends on that process is on work that does not require their judgment.
+**Read steps and time separately.** The share of steps that are AGENT is not the share of time they take. A process can have most of its steps classified AGENT and most of its time in the HUMAN ones. Report both, from this audit's own figures.
 
 ## Output Format
 
@@ -110,6 +110,6 @@ The [n] steps that must remain human:
 ## Principles
 
 - The audit is a diagnostic, not a judgment. A process that is 80% AGENT-classifiable is not a bad process. It was a good process designed for the only execution engine available at the time: a person. The audit reveals the opportunity to upgrade the delivery mechanism
-- HUMAN steps are where the CSM earns their seat. The 20-30% of steps that require judgment, relationship awareness, and strategic thinking are the most valuable activities a CSM performs. The audit protects these steps by freeing time from the 70-80% that do not require them
+- HUMAN steps are where the CSM earns their seat. The steps that require judgment, relationship awareness, and strategic thinking are the most valuable activities a CSM performs. The audit protects these steps by freeing time from the ones that do not require them
 - Agent density is the business case metric. When a CS leader needs to justify an investment in automation, the audit provides the data: "Our QBR process has 24 steps. 18 are AGENT-classifiable, consuming 3.5 hours per cycle. Across 40 accounts per CSM, that is 140 hours per quarter of work that does not require judgment"
 - Start with your highest-volume process. The audit has the most impact on processes that run frequently (check-in cadence, health reviews) or that consume the most time per cycle (QBR preparation, renewal workflows). Audit the expensive processes first

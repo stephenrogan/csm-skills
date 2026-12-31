@@ -20,6 +20,7 @@ Provide:
 - Their original goals (why they bought -- from the sales process or onboarding)
 - The audience for this narrative (champion, CFO, CEO, board, procurement)
 - Any customer-confirmed value ("they told us X" vs. "we estimate X")
+- The customer's own loaded cost per hour, and what they pay per year (needed for any money or ROI figure)
 
 ## The Value Hierarchy
 
@@ -29,7 +30,7 @@ Value narratives work on three levels. Higher levels resonate with more senior a
 |-------|-------|---------|-------------|
 | Activity | What the product does | "Your team automated 2,847 workflows this quarter" | End users, technical leads |
 | Outcome | What the activity produces | "That automation eliminated 340 hours of manual work this quarter" | Champions, managers, directors |
-| Impact | What the outcome means for the business | "At your team's loaded cost, that is EUR 51,000 in recovered productivity -- a 3.4x return on the annual investment" | CFOs, CROs, executives, board |
+| Impact | What the outcome means for the business | "At your team's loaded cost, that is EUR 51,000 in recovered productivity -- a 3.4x annualised return on the investment" | CFOs, CROs, executives, board |
 
 **Rule:** Always present at least one level above what the audience already knows. Your champion knows the activity. Give them the outcome. Your CFO does not care about the outcome. Give them the impact.
 
@@ -46,7 +47,7 @@ For each major feature or workflow the customer uses:
 **Example:**
 | Usage | Outcome | Calculation |
 |-------|---------|------------|
-| 2,847 automated workflows | 340 hours of manual work eliminated | Average 7 minutes saved per workflow * 2,847 = 19,929 minutes = 332 hours (rounded to 340) |
+| 2,847 automated workflows | 340 hours of manual work eliminated | Average 7.2 minutes saved per workflow * 2,847 = 20,498 minutes = 342 hours (rounded to 340) |
 | 47 active users (of 60 seats) | 78% adoption -- above the 65% segment median | Active users / licensed seats |
 | 12 custom reports running automatically | Replaced a manual weekly process | Customer confirmed: "We used to spend 4 hours every Monday compiling this" |
 
@@ -54,11 +55,15 @@ For each major feature or workflow the customer uses:
 
 | Outcome | Impact Translation | Method |
 |---------|-------------------|--------|
-| 340 hours saved | EUR 51,000 in recovered productivity | 340 hours * EUR 150 loaded cost/hour (mid-market SaaS team average) |
+| 340 hours saved | EUR 51,000 in recovered productivity | 340 hours * EUR 150 loaded cost/hour (illustrative -- use the rate the customer gave you) |
 | Weekly manual process eliminated | 208 hours/year freed for strategic work | 4 hours/week * 52 weeks |
 | 78% adoption (vs. 65% median) | Team is extracting above-average value from the investment | Benchmark comparison |
 
+**Rule:** Never supply the hourly cost yourself. If the customer has not given you one, show the formula ("340 hours * your loaded cost per hour"), leave the total blank, and ask for the rate.
+
 ### Step 3: Frame by Audience
+
+The figures below are illustrative: EUR 51,000 a quarter is EUR 204,000 a year, which is 3.4x an annual investment of EUR 60,000.
 
 **For the Champion:**
 "Your team automated 2,847 workflows this quarter -- up 22% from last quarter. That is roughly 340 hours your team did not spend on manual work. The adoption rate of 78% puts you in the top quartile for companies your size."
@@ -67,7 +72,7 @@ For each major feature or workflow the customer uses:
 "The annual investment in [product] is EUR [X]. This quarter alone, the platform eliminated an estimated 340 hours of manual work across the team -- approximately EUR 51,000 in recovered productivity at your team's loaded cost. That is a 3.4x annualised return. The adoption rate continues to grow, which means this return is increasing, not plateauing."
 
 **For the Board:**
-"[Customer] achieved a 3.4x return on their [product] investment this quarter through workflow automation and process efficiency. Adoption is in the top quartile for their segment. Expansion discussion is underway."
+"[Customer] is seeing a 3.4x annualised return on their [product] investment through workflow automation and process efficiency. Adoption is in the top quartile for their segment. Expansion discussion is underway."
 
 ### Step 4: Address the Gaps Honestly
 

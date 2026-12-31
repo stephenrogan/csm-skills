@@ -15,7 +15,7 @@ Designs a structured intervention plan for an at-risk account. A save play is no
 ## How to Use
 
 Provide:
-- Account name, ARR, renewal date (days remaining)
+- Account name, ARR, renewal date and notice date (the last day the customer can give notice, if the contract has one), with days remaining to each
 - Why the account is at risk (the specific risk drivers, not just "at risk")
 - How long the risk has been present
 - What has been tried so far (if anything)
@@ -42,7 +42,9 @@ The intervention must match the cause. A product-fit save play on a relationship
 
 ### Step 2: Design the Intervention
 
-For the identified root cause, build a phased response:
+**Decision date** = the notice date if the contract has one and it has not passed, otherwise the renewal date. It is the real deadline: once notice is given, the save is far harder.
+
+For the identified root cause, build a phased response. The phases below assume at least 8 weeks to the decision date. If there is less time, shorten them so that all three finish, and the customer has been asked to commit, at least one week before it. If there are fewer than 4 weeks, run Phases 1 and 2 together and engage the decision-maker in week 1.
 
 **Phase 1: Stabilise (Week 1)**
 - Acknowledge the situation. Contact the customer directly -- do not wait for the scheduled touchpoint
@@ -77,7 +79,7 @@ For the identified root cause, build a phased response:
 |----------|--------|--------|----------|
 | Customer re-engagement | Response to outreach, meeting scheduled | Customer actively engaged in the save conversation | Week 1 |
 | Root cause addressed | Depends on the cause (issue resolved, value presented, relationship rebuilt) | Customer acknowledges progress | Week 4 |
-| Renewal commitment | Verbal or written confirmation of intent to renew | Customer commits to renewal (verbal minimum) | Week 6-8 |
+| Renewal commitment | Verbal or written confirmation of intent to renew | Customer commits to renewal (verbal minimum) | Week 6-8, or one week before the decision date if sooner |
 
 ### Step 5: Define the Walk-Away Point
 
@@ -94,7 +96,7 @@ Not every account is saveable. Define in advance what constitutes a walk-away:
 
 ```
 ## Save Play: [Account Name]
-**ARR:** EUR [amount] | **Risk Level:** [High/Critical] | **Renewal:** [date] ([days])
+**ARR:** EUR [amount] | **Risk Level:** [High/Critical] | **Renewal:** [date] ([days]) | **Notice date:** [date] ([days]) or [none / not known]
 **Created:** [date] | **Owner:** [CSM name]
 
 ### Root Cause
@@ -104,10 +106,10 @@ Not every account is saveable. Define in advance what constitutes a walk-away:
 **Phase 1: Stabilise (Week 1)**
 [Actions with owners and dates]
 
-**Phase 2: Address (Weeks 2-4)**
+**Phase 2: Address (Weeks 2-4, or shorter)**
 [Actions with owners and dates]
 
-**Phase 3: Rebuild (Weeks 4-8)**
+**Phase 3: Rebuild (Weeks 4-8, or shorter)**
 [Actions with owners and dates]
 
 ### Success Criteria
@@ -119,14 +121,14 @@ Not every account is saveable. Define in advance what constitutes a walk-away:
 ### Review Cadence
 Weekly status check: [day]
 Manager review: [date]
-Decision point: [date]
+Decision point: [date, at least one week before the decision date]
 ```
 
 ## Quality Gates
 
 - Is the root cause diagnosed, not assumed? "They are at risk" is not a diagnosis. "Champion departed 30 days ago, no replacement identified, economic buyer unengaged, and usage is declining" is a diagnosis
 - Does the intervention match the root cause? A save play that focuses on product demos when the root cause is relationship erosion addresses the wrong problem
-- Is the timeline realistic given the renewal date? A 12-week save play on an account renewing in 4 weeks is too slow
+- Does the plan finish before the decision date? A 12-week save play on an account renewing in 4 weeks is too slow. So is an 8-week play when the customer can give notice in 4
 - Is there a walk-away point defined? Save plays without an exit criteria become resource sinks. Know when to stop
 - Are the success criteria measurable? "Things improve" is not a success criterion. "Customer re-engages and verbally commits to renewal by Week 6" is
 

@@ -20,7 +20,7 @@ Provide everything you know about the account:
 - Account basics: name, ARR, tenure, product tier, segment
 - Current state: health, usage, engagement, support status
 - Stakeholder landscape: who matters, relationship strength, coverage gaps
-- Commercial context: renewal date, expansion potential, pricing history
+- Commercial context: renewal date, notice date (the last day the customer can give notice, if the contract has one), expansion potential, pricing history
 - Risks: what could go wrong in the next 90 days
 - Opportunities: what could go right
 - Your goal: what does success look like for this account in 90 days?
@@ -101,7 +101,7 @@ What could derail the plan and what you will do about it:
 **Period:** [Start Date] -- [End Date]
 **Created by:** [CSM Name] | **Created:** [Date]
 
-**Account:** [ARR] | [Health] | [Renewal: Date/Days] | [Segment]
+**Account:** [ARR] | [Health] | [Renewal: Date/Days] | [Notice date: Date/Days, or none / not known] | [Segment]
 
 ### Account Snapshot
 [Completed dimension table]

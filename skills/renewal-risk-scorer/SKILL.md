@@ -15,7 +15,7 @@ Scores renewal risk across the dimensions that actually predict whether a custom
 ## How to Use
 
 Provide:
-- Account name, ARR, renewal date, days to renewal
+- Account name, ARR, renewal date, notice date (the last day the customer can give notice, if the contract has one), days to each
 - Health status and trajectory (improving, stable, declining)
 - Usage and adoption (growing, stable, declining, key features used/unused)
 - Engagement (touchpoint recency, responsiveness, meeting attendance)
@@ -49,6 +49,12 @@ Score each dimension 1-5:
 | 3.1-4.0 | High risk | Renewal is uncertain. Specific intervention needed | Act this week. Build a dedicated save/retention plan |
 | 4.1-5.0 | Critical risk | Renewal is unlikely without significant intervention | Act today. Executive engagement. Commercial flexibility. All-hands retention effort |
 
+### Adjust for Time
+
+**Decision date** = the notice date if the contract has one and it has not passed, otherwise the renewal date.
+
+If fewer than 45 days remain to the decision date and the renewal is not confirmed, move the action urgency up one level (for example, from "Engage within 2 weeks" to "Act this week"). The score and classification stay the same. If the notice date has passed, check whether the customer gave notice before you score.
+
 ## Identifying the Primary Risk Driver
 
 The composite score tells you overall risk. The dimension scores tell you where to focus.
@@ -69,7 +75,7 @@ The composite score tells you overall risk. The dimension scores tell you where 
 
 ```
 ## Renewal Risk Assessment: [Account Name]
-**ARR:** EUR [amount] | **Renewal:** [date] ([days] days)
+**ARR:** EUR [amount] | **Renewal:** [date] ([days] days) | **Notice date:** [date] ([days] days) or [none / not known]
 **Assessed by:** [CSM name] | **Date:** [date]
 
 ### Risk Scores

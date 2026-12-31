@@ -61,8 +61,8 @@ Quantify the expected impact:
 |-------------|----------------|---------|
 | Revenue protected | Identify at-risk ARR that the investment directly addresses. Apply estimated save rate improvement | "2 additional CSMs would reduce average book size from 50 to 35 accounts, enabling proactive management of the 8 at-risk accounts (EUR 340k ARR) currently receiving only reactive support. At a conservative 20% save rate improvement, that protects EUR 68k in ARR" |
 | Revenue generated | Identify expansion pipeline capacity that the investment enables | "Reduced book size frees an estimated 6 hours/week per CSM for expansion conversations. Based on current conversion rates, this produces an estimated EUR 120k in expansion ARR in the first year" |
-| Cost avoided | Calculate the cost of the problem continuing | "Without additional capacity, churn is projected to increase by [X]%, costing EUR [Y] in lost ARR. The investment cost is EUR [Z] -- [fraction] of the revenue at risk" |
-| Efficiency gained | Calculate time saved * loaded cost | "The CS platform automates [X] hours/week of manual work across the team. At a loaded cost of EUR [Y]/hour, that is EUR [Z]/year in recovered capacity" |
+| Cost avoided (risk of inaction only) | Calculate the cost of the problem continuing. Do not add this to revenue protected -- it is the same ARR counted twice | "Without additional capacity, churn is projected to increase by [X]%, costing EUR [Y] in lost ARR. The investment cost is EUR [Z] -- [fraction] of the revenue at risk" |
+| Efficiency gained | Calculate time saved * loaded cost. Leave out any hours already counted as expansion capacity | "The CS platform automates [X] hours/week of manual work across the team. At a loaded cost of EUR [Y]/hour, that is EUR [Z]/year in recovered capacity" |
 
 ### The Risk of Inaction
 
@@ -100,7 +100,7 @@ End with a specific, time-bound request:
 [What, cost, timeline, dependencies]
 
 ### The Return
-[Revenue protected + generated + cost avoided]
+[Revenue protected + revenue generated + efficiency gained]
 
 ### Risk of Inaction
 [What happens without the investment]

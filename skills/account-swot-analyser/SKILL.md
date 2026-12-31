@@ -18,6 +18,7 @@ The SWOT framework is simple. The value is in the discipline of honest assessmen
 
 Provide:
 - Account name, ARR, tenure, segment, product tier
+- Renewal date and notice date (the last day the customer can give notice, if the contract has one)
 - Usage and adoption data (what they are using, what they are not)
 - Relationship landscape (who you know, relationship strength, coverage gaps)
 - Customer goals and how the product serves them
@@ -102,7 +103,7 @@ The analysis is only useful if it drives action. For each quadrant:
 ```
 ## SWOT Analysis: [Account Name]
 **Date:** [date] | **Analyst:** [CSM name]
-**ARR:** [amount] | **Health:** [band] | **Renewal:** [date]
+**ARR:** [amount] | **Health:** [band] | **Renewal:** [date] | **Notice date:** [date, or none / not known]
 
 ### Strengths
 | Strength | Evidence | Action to Leverage |
@@ -125,7 +126,7 @@ The analysis is only useful if it drives action. For each quadrant:
 | [threat] | [H/M/L] | [H/M/L] | [signal] | [what to do] |
 
 ### Strategic Priority
-[One sentence: given this analysis, what is the single most important thing to focus on for this account in the next 90 days?]
+[One sentence: given this analysis, what is the single most important thing to focus on for this account in the next 90 days, or before the notice or renewal date if that is sooner?]
 ```
 
 ## Quality Gates
