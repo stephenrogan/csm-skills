@@ -41,6 +41,15 @@ Score the situation on four dimensions:
 | 14-17 | Escalate with urgency. This requires attention beyond your level. Route to CS leadership and the relevant functional team |
 | 18-20 | Escalate immediately. Executive-level attention. Same-day routing to CS leadership and potentially CRO |
 
+**Two overrides. Check these before you use the total:**
+
+| If you scored | Then, whatever the total |
+|---------------|--------------------------|
+| CSM capability 5 | Escalate. You have said you cannot resolve it alone, so "handle it yourself" is not an option. A total of 4-8 becomes "Escalate for support" |
+| Time sensitivity 5 | Act the same day. If you cannot resolve it yourself today, escalate today |
+
+If both apply, escalate the same day. An override can raise the decision, never lower it.
+
 ## Escalation Routing Guide
 
 | Issue Type | Route To | When |
@@ -81,6 +90,8 @@ Score the situation on four dimensions:
 | CSM capability | [1-5] | [why] |
 | **Total** | **[4-20]** | |
 
+**Override:** [None / Capability 5: must escalate / Time sensitivity 5: same day / Both]
+
 ### Decision
 [Handle yourself / Escalate for support / Escalate with urgency / Escalate immediately]
 
@@ -93,6 +104,7 @@ Score the situation on four dimensions:
 
 ## Quality Gates
 
+- Did you check both overrides? A low total with a 5 on capability still means escalate
 - Did you score all four dimensions honestly? The temptation is to underweight "CSM capability" because admitting you need help feels uncomfortable. Asking for help early is a sign of judgment, not weakness
 - Is the specific ask clear? If you are escalating, the receiving team should know exactly what you need from them. "Help" is not an ask
 - Have you communicated with the customer? An internal escalation without a customer communication is half an escalation. They need to know you are taking action

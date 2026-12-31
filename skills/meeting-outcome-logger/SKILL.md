@@ -14,6 +14,8 @@ Structures a customer meeting into a CRM-ready record. Different from the call s
 
 The gap this fills: most CSMs either skip CRM logging entirely (too time-consuming) or write a sentence that does not capture enough for anyone else to act on. This skill makes logging take 2 minutes instead of 10 and produces a record that is genuinely useful.
 
+**The whole record is internal.** Outcome, sentiment, account status and notes are your assessment of the customer. Never send the record to them. If they need a summary, write a separate one with only the decisions, action items and next meeting.
+
 ## How to Use
 
 After a customer meeting, provide:
@@ -59,6 +61,7 @@ Beyond the outcome classification, capture the emotional tone:
 
 ```
 ## Meeting Record: [Account Name]
+**INTERNAL -- do not share with the customer**
 **Date:** [date] | **Type:** [meeting type] | **Duration:** [minutes]
 
 **Attendees:**
@@ -83,8 +86,8 @@ Beyond the outcome classification, capture the emotional tone:
 
 **Next Touchpoint:** [Date and type]
 
-**Internal Notes (not customer-visible):**
-[Anything the CSM observed that should not be in the customer-facing record: political dynamics, competitor mentions, relationship concerns, stakeholder observations]
+**Internal Notes:**
+[Anything the CSM observed beyond what was said: political dynamics, competitor mentions, relationship concerns, stakeholder observations]
 ```
 
 ## What Makes This Different from Just Writing Notes
@@ -93,7 +96,7 @@ The structured format ensures:
 1. **Outcome classification** drives downstream workflows automatically -- a "concern surfaced" outcome can trigger a risk review without the CSM manually flagging it
 2. **Sentiment tracking** over time reveals trends invisible in individual meetings. A customer who moved from "enthusiastic" to "neutral" to "concerned" over three meetings is on a trajectory, even if each individual meeting seemed fine
 3. **Action items with owners and deadlines** prevent the "we discussed it but nobody did it" pattern
-4. **Internal notes** separate what the customer should see from what the CSM observed -- political dynamics, competitive mentions, and relationship assessments do not belong in a customer-visible record
+4. **Internal notes** separate what was said from what the CSM observed -- political dynamics, competitive mentions, and relationship assessments
 5. **Consistency** makes reporting meaningful. If every CSM logs meetings the same way, portfolio-level reporting (engagement health, outcome distribution, sentiment trends) becomes reliable
 
 ## Quality Gates

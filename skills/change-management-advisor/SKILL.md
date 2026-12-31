@@ -12,7 +12,7 @@ metadata:
 
 Provides a framework for helping customers overcome internal adoption resistance. The most valuable consultative skill in a CSM's toolkit -- and the one most CSMs lack because it requires understanding organisational psychology, not just product knowledge.
 
-The insight: when adoption stalls, the problem is rarely the product. It is that the people who need to use the product have not been given a reason to change, a path to follow, or support along the way. The CSM's role is not to fix this for the customer -- it is to advise them on how to fix it themselves.
+The insight: when adoption stalls, the problem is rarely the product. It is that the people who need to use the product have not been given a reason to change, a path to follow, or support along the way. Rarely is not never, so rule out a product fault first. The CSM's role is not to fix this for the customer -- it is to advise them on how to fix it themselves.
 
 ## How to Use
 
@@ -26,10 +26,11 @@ Provide:
 
 ## The Adoption Blockers Framework
 
-Adoption failures have five root causes. Most stalled rollouts involve 2-3 of these simultaneously:
+Adoption failures have six root causes. Most stalled rollouts involve 2-3 of these simultaneously. Check for a product fault first: it can look like weak motivation.
 
 | Blocker | Signal | What It Actually Means |
 |---------|--------|----------------------|
+| Product fault | "It loses my work" / "The numbers are wrong" / "We went back to the old way because it broke" | The product is failing at this job. People are avoiding a broken tool, not resisting change |
 | Awareness | "I did not know we had this tool" / "What does it do?" | The rollout communication failed. People cannot adopt what they do not know exists |
 | Relevance | "This does not apply to my work" / "I do not see how this helps me" | The value proposition was not translated to this role's specific workflows. Generic "this tool is great" messaging does not drive adoption |
 | Ability | "I tried it and could not figure it out" / "It is too complex" | Training was insufficient, the UX is too complex for this audience, or the product requires configuration they do not have |
@@ -44,6 +45,7 @@ Ask the customer (or help them ask their team):
 
 | Question | What the Answer Reveals |
 |----------|----------------------|
+| "Did anyone stop because something broke, lost data or gave a wrong result? Is there an open ticket?" | Product fault |
 | "Does every target user know the product exists and what it does?" | Awareness |
 | "Can each target user explain how it applies to their specific daily work?" | Relevance |
 | "Has every target user completed the training and can they perform the core workflows independently?" | Ability |
@@ -67,10 +69,13 @@ The CSM's advisory role: help the customer's sponsor and champion develop a stra
 
 ### Step 3: Build the Adoption Plan
 
+**If there is a product fault, fix it first.** Do not ask affected users to return, and do not plan training or incentives for them, until the fault is fixed and one of them has confirmed it works. Teams the fault does not touch can continue.
+
 For each blocker identified, recommend a specific intervention:
 
 | Blocker | Intervention | CSM's Role | Customer's Role |
 |---------|-------------|-----------|----------------|
+| Product fault | Fix, then check with an affected user, then invite the team back | Raise the fault internally with evidence. Give the customer honest status and dates. Agree a workaround if there is one | Supply examples. Name one user to confirm the fix |
 | Awareness | Internal communication campaign -- email from sponsor, team meeting announcement, Slack channel | Provide the messaging framework and value narrative | Execute the communication through their internal channels |
 | Relevance | Role-specific value mapping -- show each role how the product applies to their daily workflow | Help build the role-specific use cases and materials (pa-enablement-orchestrator content) | Present the materials to each team with their manager's endorsement |
 | Ability | Targeted training by role, with hands-on practice, not just a demo | Deliver or support the training sessions. Provide self-serve resources | Ensure attendance. Provide time for training. Support post-training practice |
@@ -113,6 +118,7 @@ The CSM's advisory continues throughout the rollout:
 ### Blocker Diagnosis
 | Blocker | Present? | Evidence | Severity |
 |---------|----------|----------|----------|
+| Product fault | [Yes/No] | [Evidence, ticket number] | [H/M/L] |
 | Awareness | [Yes/No] | [Evidence] | [H/M/L] |
 | Relevance | [Yes/No] | [Evidence] | [H/M/L] |
 | Ability | [Yes/No] | [Evidence] | [H/M/L] |
@@ -135,6 +141,7 @@ The CSM's advisory continues throughout the rollout:
 ## Quality Gates
 
 - Did you diagnose the blocker(s) before prescribing interventions? "Do more training" is the default prescription. It only works if the actual blocker is Ability. If the blocker is Motivation, more training is wasted effort
+- Did you check open tickets before calling it resistance? Persuading people to use something that is broken costs you their trust
 - Is the plan achievable by the customer, not just by you? The CSM advises. The customer executes. If the plan requires the CSM to manage the customer's internal communication, training, and accountability, it will not scale and it will not stick
 - Does the plan address resistors specifically? Ignoring resistors does not make them neutral. It makes them quietly effective at undermining adoption
 - Is there a phased approach? All-at-once rollouts fail more often than phased rollouts because there is no learning loop and no internal social proof
@@ -142,7 +149,7 @@ The CSM's advisory continues throughout the rollout:
 
 ## Principles
 
-- Adoption is a change management problem, not a product problem. The product is a tool. People adopt tools when the cost of the old way exceeds the cost of the new way. Your job is to help make that calculus clear
+- Once the product works for the job, adoption is a change management problem. The product is a tool. People adopt tools when the cost of the old way exceeds the cost of the new way. Your job is to help make that calculus clear
 - The CSM is an advisor, not a project manager. You do not manage the customer's internal rollout. You provide the framework, the data, and the product expertise. They provide the organisational authority, the internal communication, and the accountability
 - Motivation is the hardest blocker to solve because it requires something the CSM cannot provide: internal leadership commitment. If the customer's leadership will not mandate or incentivise adoption, no amount of training or communication will drive sustained usage
 - Quick wins create momentum. Do not design a 6-month adoption programme before showing value in week 2. Find the simplest, most visible win and build from there
