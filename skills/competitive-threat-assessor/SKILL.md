@@ -17,7 +17,7 @@ The key insight: competitive threats are symptoms, not causes. A customer evalua
 ## How to Use
 
 Provide:
-- Account name, ARR, renewal date
+- Account name, ARR, renewal date, notice date (the last day the customer can give notice, if the contract has one)
 - What competitor was mentioned (or "unknown -- they said they are looking at alternatives")
 - How you learned about it (customer told you directly, heard from champion, noticed in a support ticket, third-party intelligence)
 - What triggered the evaluation (product gap, pricing, service failure, proactive competitor outreach, new leadership with a prior vendor preference)
@@ -39,7 +39,9 @@ Score each dimension on a 1-5 scale:
 | Competitor fit | Competitor is weaker for this use case | Competitor is comparable | Competitor is stronger for the specific need that triggered the evaluation |
 | Relationship strength | Deep multi-threaded relationship with executive coverage | Adequate relationship, champion supportive | Thin or strained, single-threaded, champion departed |
 | Switching cost | High (deep integrations, trained team, embedded workflows) | Moderate (some integrations, moderate training) | Low (standalone tool, minimal configuration, easy to replace) |
-| Time pressure | Renewal 6+ months out | Renewal 60-180 days out | Renewal under 60 days |
+| Time pressure | Decision date 6+ months out | Decision date 60-180 days out | Decision date under 60 days |
+
+**Decision date** = the notice date if the contract has one and it has not passed, otherwise the renewal date.
 
 **Composite threat score** = average of 6 dimensions.
 
@@ -101,6 +103,7 @@ Based on the assessment:
 **Competitor:** [Named or unknown]
 **Evaluation Stage:** [Early/Active/Decision imminent]
 **Renewal Date:** [Date] ([X] days)
+**Notice Date:** [Date] ([X] days) or [none / not known]
 
 ### Response Strategy
 [2-3 sentences on the overall approach based on root cause and stage]
@@ -109,7 +112,7 @@ Based on the assessment:
 1. [Specific action with owner]
 2. [Specific action with owner]
 
-### 30-Day Plan
+### 30-Day Plan (or to the decision date, if sooner)
 1. [Action to address root cause]
 2. [Action to reinforce value]
 3. [Action to strengthen relationship]
@@ -134,7 +137,7 @@ Based on the assessment:
 - Did you diagnose the root cause before planning the response? Responding to a pricing threat with a product demo is a waste of everyone's time
 - Is the competitive analysis specific to what this customer cares about? A generic feature comparison is not useful. A comparison on the 2-3 capabilities that triggered the evaluation is
 - Are you being honest about where the competitor is stronger? Self-deception in competitive analysis leads to responses that miss the point
-- Is the response plan actionable within the timeline? A 30-day plan on an account with 20 days to renewal is too slow
+- Is the response plan actionable within the timeline? A 30-day plan on an account with 20 days to its decision date is too slow
 - Have you considered the possibility that you might lose? Not every account is saveable. If the switching cost is low, the competitor is stronger on the triggering need, and the relationship is thin, the honest assessment may be "invest time proportionally and prepare for the loss"
 
 ## Principles

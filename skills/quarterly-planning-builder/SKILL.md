@@ -17,6 +17,7 @@ Structures the CSM's quarter with clear priorities, measurable targets, and a pl
 Provide:
 - Your portfolio (account count, total ARR, health distribution)
 - Renewals this quarter (which accounts, ARR, risk level)
+- Notice dates this quarter (the last day a customer can give notice), including for renewals that fall next quarter
 - Expansion opportunities (which accounts, estimated value, stage)
 - At-risk accounts (which accounts, ARR, what is happening)
 - Strategic priorities from your manager or leadership (if any)
@@ -33,6 +34,7 @@ Provide:
 | ARR | [total] | [+/- from last quarter] |
 | Health distribution | Strong: [n], Healthy: [n], At Risk: [n], Critical: [n] | [changes from last quarter] |
 | Renewals this quarter | [count], EUR [ARR] | [risk breakdown] |
+| Notice dates this quarter | [count], EUR [ARR] | [risk breakdown] |
 | Expansion pipeline | [count], EUR [estimated value] | [stage breakdown] |
 
 ### 2. Quarterly Objectives (Maximum 4)
@@ -68,7 +70,7 @@ Classify your accounts into four management tiers for the quarter:
 
 | Date | Event | Account(s) | Preparation Needed |
 |------|-------|-----------|-------------------|
-| [date] | [renewal, QBR, executive meeting, etc.] | [account] | [what to prepare before this date] |
+| [date] | [notice date, renewal, QBR, executive meeting, etc.] | [account] | [what to prepare before this date] |
 
 ### 5. Risk Register
 

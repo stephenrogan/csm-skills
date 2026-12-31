@@ -18,6 +18,7 @@ The renewal conversation starts the moment the CSM first mentions renewal. That 
 
 Provide:
 - Account name, ARR, renewal date, days remaining
+- Notice date (the last day the customer can give notice, if the contract has one) and whether the contract renews automatically
 - Account health (strong, healthy, at risk, critical)
 - Value delivered (metrics, outcomes, ROI -- whatever you have)
 - Key stakeholders involved in the renewal decision
@@ -26,6 +27,8 @@ Provide:
 - Prior renewal history (smooth renewals? Negotiated last time? First renewal?)
 
 ## Approach Selection
+
+**Check the timing first.** The conversation should open well before the notice date, not just before the renewal date. If the notice date is less than 30 days away, ask for the meeting this week and use the notice date, not the renewal date, to decide how soon. Do not use the notice date as pressure on the customer.
 
 The skill produces 2-3 opening approaches because renewal conversations are not one-size-fits-all. The right approach depends on the relationship, the account health, and the commercial context.
 

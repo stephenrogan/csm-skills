@@ -20,7 +20,7 @@ Provide:
 - Your calendar for the week (meetings already scheduled)
 - Your account list with current status (or the output from book-prioritisation)
 - Overdue items (commitments, follow-ups, actions from prior weeks)
-- Upcoming events (renewals in the next 30 days, QBRs, escalation check-ins)
+- Upcoming events (renewals and notice dates in the next 30 days, QBRs, escalation check-ins)
 - Proactive work you want to do but keep deferring (account strategy, multi-threading, adoption planning)
 - Available hours (total working hours minus meetings already scheduled)
 - Anything non-account-related (training, internal meetings, admin)
@@ -46,7 +46,7 @@ These happen regardless of what else is on the list:
 - Meetings already on the calendar (customer calls, internal syncs)
 - Commitments with deadlines this week (things you promised to deliver)
 - Escalations requiring same-day attention
-- Renewals in the next 14 days that need progress
+- Renewals or notice dates in the next 30 days that need progress
 
 List them, estimate time, and subtract from your available hours. What remains is your discretionary time.
 

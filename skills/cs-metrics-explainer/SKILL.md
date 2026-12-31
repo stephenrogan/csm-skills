@@ -58,7 +58,7 @@ How to explain this metric to different audiences (CFO, CRO, board, team).
 NRR = (Starting ARR - Churn - Contraction + Expansion) / Starting ARR * 100
 
 **Example:** Starting ARR EUR 10M, Churn EUR 500k, Contraction EUR 200k, Expansion EUR 1.2M
-NRR = (10M - 500k - 200k + 1.2M) / 10M = 115%
+NRR = (10M - 500k - 200k + 1.2M) / 10M = 105%
 
 **Benchmarks:**
 
@@ -74,7 +74,7 @@ NRR = (10M - 500k - 200k + 1.2M) / 10M = 115%
 
 **Misinterpretation:** NRR >100% does not mean you are not losing customers. It means expansion from remaining customers exceeds the revenue lost. You can have 15% logo churn and still show 110% NRR if your expanding accounts grow enough. Track logo churn separately.
 
-**Present to CFO as:** "For every EUR 1 of revenue we started the year with from existing customers, we ended the year with EUR 1.15. Our existing customer base is a growing asset, not a depreciating one."
+**Present to CFO as:** "For every EUR 1 of revenue we started the year with from existing customers, we ended the year with EUR 1.05. Our existing customer base is a growing asset, not a depreciating one."
 
 ### Gross Revenue Retention (GRR)
 

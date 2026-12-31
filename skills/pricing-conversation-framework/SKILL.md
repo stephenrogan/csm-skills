@@ -85,7 +85,7 @@ Five reasons customers ask for discounts -- each has a different response:
 
 1. Do not panic. Do not immediately offer a discount
 2. Ask: "What are you comparing? Is it the same scope, the same capabilities, the same support level?"
-3. Reframe from price to total cost: "The price difference is EUR 10k/year. Your team saves an estimated 340 hours/year. At your team's loaded cost, that is EUR 50k in productivity. The ROI is 5x even at our current pricing"
+3. Reframe from price to total cost: "The price difference is EUR 10k/year. Your team saves an estimated 340 hours/year with us. At the hourly cost you gave us, that is about EUR 50k in productivity. How much of that would you keep if you switched?" Only the saving the competitor could not match counts against the EUR 10k. If you quote an ROI, divide the value by the full annual price, not by the price difference
 4. If the competitor genuinely offers equivalent value at a lower price, you may need to adjust. But make sure the comparison is valid first
 
 ## Output Format

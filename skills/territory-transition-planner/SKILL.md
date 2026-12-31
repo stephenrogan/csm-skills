@@ -15,9 +15,9 @@ Builds the 30-60-90 day plan for a CSM taking over a new book. The first 90 days
 ## How to Use
 
 Provide:
-- Your new book of accounts (names, ARR, health if known, renewal dates)
+- Your new book of accounts (names, ARR, health if known, renewal dates, and notice dates: the last day each customer can give notice)
 - What handoff materials exist (account briefs, CRM notes, outgoing CSM context)
-- Upcoming critical events (renewals in next 90 days, active escalations, scheduled QBRs)
+- Upcoming critical events (renewals and notice dates in next 90 days, active escalations, scheduled QBRs)
 - Your capacity (how many accounts, what segment, do you have other responsibilities during ramp?)
 - Whether an outgoing CSM is available for knowledge transfer (and for how long)
 
@@ -29,13 +29,14 @@ Provide:
 
 **Priority 1: Immediate attention accounts**
 These need your engagement in week 1:
-- Accounts renewing in the next 60 days (you must own the renewal conversation)
+- Accounts with a notice date or renewal in the next 60 days (you must own the renewal conversation)
 - Accounts with active escalations or open P1/P2 tickets (customers in pain)
 - Accounts flagged as at-risk or critical by the outgoing CSM
 - Accounts with scheduled QBRs or executive meetings in the next 30 days
 
 **Priority 2: High-value accounts**
 These need introduction in weeks 2-3:
+- Accounts with a notice date or renewal 60-90 days away (introduce yourself in week 2)
 - Top 10 accounts by ARR (your highest-value relationships)
 - Accounts with active expansion opportunities
 - Strategic accounts (logo value, reference potential, board-level visibility)
@@ -93,9 +94,9 @@ These can wait until month 2:
 
 ## Triage Matrix
 
-For initial account prioritisation:
+For initial account prioritisation. Count days to the notice date if the contract has one and it has not passed, otherwise to the renewal date:
 
-| | Renewal < 90 days | Renewal 90-180 days | Renewal 180+ days |
+| | < 90 days | 90-180 days | 180+ days |
 |---|---|---|---|
 | **At Risk / Critical** | Immediate -- protect revenue | This month -- investigate and intervene | Monitor closely -- early intervention |
 | **Healthy** | Engage within 2 weeks -- prepare for renewal | Introduce by month 2 -- standard cadence | Introduce by month 2-3 -- standard cadence |
@@ -123,7 +124,7 @@ If the outgoing CSM is available, cover these in your sessions:
 ### Triage Classification
 | Priority | Accounts | ARR | Key Events |
 |----------|----------|-----|-----------|
-| Immediate | [count] | [ARR] | [renewals, escalations, QBRs] |
+| Immediate | [count] | [ARR] | [notice dates, renewals, escalations, QBRs] |
 | High-value | [count] | [ARR] | [expansion, strategic] |
 | Standard | [count] | [ARR] | [stable] |
 
@@ -147,7 +148,7 @@ Day 90 review: [date]
 
 ## Quality Gates
 
-- Are the highest-risk accounts identified and scheduled for week 1? Any renewal under 60 days or active escalation that you do not personally engage in week 1 is a potential loss
+- Are the highest-risk accounts identified and scheduled for week 1? Any notice date or renewal under 60 days, or active escalation, that you do not personally engage in week 1 is a potential loss
 - Is the knowledge transfer captured in writing? Verbal-only knowledge transfer evaporates within days. Write it down
 - Is the plan realistic given your capacity? A 50-account book cannot be deeply engaged in 30 days. The triage matrix ensures you focus where it matters most, not where it is easiest
 - Does the Day 90 deliverable set you up for the long term? A transition plan that ends at Day 90 with "now manage the book" is incomplete. It should end with strategic plans, an expansion pipeline, and a cadence
