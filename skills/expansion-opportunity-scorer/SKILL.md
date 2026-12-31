@@ -54,9 +54,11 @@ Score each dimension 1-5:
 | 3.1-4.0 | Ready | Foundation is strong. Time to initiate the expansion conversation | Build the commercial case. Engage the decision-maker. Propose the expansion |
 | 4.1-5.0 | High confidence | Customer is essentially asking for expansion. Execution risk only | Act this week. The conversation is warm. Delaying risks losing momentum or timing |
 
+**If the customer has asked to buy, reply within 2 working days whatever the score.** The score then tells you what to cover in the conversation, not whether to have it. Use the call to understand the need and fill the weakest dimensions. If there is an open problem, raise it yourself and give its status before you discuss price.
+
 ## The Expansion Conversation Sequence
 
-When readiness score is 3.1+:
+When readiness score is 3.1+, or the customer has asked to buy:
 
 ### Step 1: Confirm the Need (Consultative, Not Sales)
 
@@ -105,6 +107,7 @@ Specific, tied to their timeline, with a clear next step.
 | Health | [1-5] | [data] |
 
 ### Composite: [X.X] -- [Classification]
+**Customer asked to buy:** [No / Yes, on [date]. Reply by [date, within 2 working days]]
 
 ### Blockers
 [Any blockers and resolution plan, or "None identified"]
@@ -115,6 +118,7 @@ Specific, tied to their timeline, with a clear next step.
 
 ## Quality Gates
 
+- Did the customer ask? If so, is there a reply date within 2 working days? Leaving a buyer waiting for 30 days because the score is low loses the sale and the goodwill
 - Is the signal real? A CSM projecting expansion hope onto a neutral account wastes commercial effort and risks the relationship. Verify the signal: did the customer indicate interest or are you interpreting usage data optimistically?
 - Are blockers identified and addressed? Proposing expansion with an unresolved P1 ticket is self-sabotage
 - Is the decision-maker identified and at least aware? An expansion proposal that reaches the champion but never reaches the budget holder stalls indefinitely
