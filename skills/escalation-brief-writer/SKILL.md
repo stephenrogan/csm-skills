@@ -22,7 +22,7 @@ Provide:
 - What the customer impact is (in their terms, not in your terms)
 - What you have already tried (every resolution attempt and its outcome)
 - What you need from the receiving team (specific, not "please help")
-- The commercial context (account priority, renewal proximity, strategic importance; ARR if the brief is going to leadership or finance)
+- The commercial context (account priority, renewal date, notice date if the contract has one, strategic importance; ARR if the brief is going to leadership or finance)
 - What the customer knows and expects (their current understanding and timeline expectation)
 
 ## Brief Structure
@@ -32,7 +32,7 @@ Provide:
 One line that answers: what is happening, to whom, and what is at stake.
 
 **Bad:** "Customer issue -- needs attention"
-**Good:** "API latency affecting Acme Corp -- P1 open 12 days, high-priority account, renewal in 67 days"
+**Good:** "API latency affecting Acme Corp -- P1 open 12 days, high-priority account, can give notice until April 16 (37 days), renewal in 67 days"
 
 The headline should be understandable by someone who has never heard of this account. If the recipient needs to read the entire brief to understand the headline, the headline failed.
 
@@ -92,11 +92,12 @@ What the customer has been told, what they expect, and their current sentiment.
 
 Why this matters beyond the immediate issue.
 
-**Who sees revenue:** briefs to Engineering, Product or Support show the account priority (high, medium or low) and renewal date, not ARR or any other revenue figure. Include revenue for them only if the CSM approves it for that brief. CS leadership and finance see the full table.
+**Who sees revenue:** briefs to Engineering, Product or Support show the account priority (high, medium or low), notice date and renewal date, not ARR or any other revenue figure. Include revenue for them only if the CSM approves it for that brief. CS leadership and finance see the full table.
 
 | Element | Data |
 |---------|------|
 | Account priority | High |
+| Notice date (last day the customer can give notice) | April 16 (37 days), or "none" or "not known" |
 | Renewal date | May 16 (67 days) |
 | Strategic importance | Mid-market reference account. Active case study in pipeline |
 | ARR (leadership and finance, or if approved) | EUR 85,000 |
@@ -136,7 +137,7 @@ Why this matters beyond the immediate issue.
 [What they know, expect, and feel]
 
 ### Commercial Context
-[Account priority, renewal, strategic importance]
+[Account priority, notice date and renewal date with days to each, strategic importance]
 [ARR and revenue at risk: leadership and finance only, unless the CSM approves it for this team]
 ```
 
@@ -146,7 +147,7 @@ Why this matters beyond the immediate issue.
 - Is the customer impact described in business terms, not technical terms? The receiving team needs to understand why this matters, not just what is broken
 - Is every resolution attempt documented? Duplication of failed attempts wastes time and frustrates the customer
 - Is the ask specific with a deadline? "Please prioritise" is not an ask. A named action with a target date is
-- Is the commercial context present? Engineering and product teams rarely see what an account means to the business. A clear priority and renewal date helps them decide what to do first
+- Is the commercial context present? Engineering and product teams rarely see what an account means to the business. A clear priority, notice date and renewal date help them decide what to do first. If there is a notice date, it is the real deadline
 - If this is going to Engineering, Product or Support, have you removed ARR and other revenue figures everywhere, headline included, or approved sharing them?
 
 ## Principles
