@@ -18,7 +18,7 @@ Provide:
 - The issue (what is happening)
 - The customer impact (how it affects their business)
 - What you have tried (your resolution attempts so far)
-- The account context (ARR, health, renewal proximity, strategic importance)
+- The account context (ARR, health, renewal date, notice date if the contract has one, strategic importance)
 - Your gut feel (do you think you can resolve this, or do you need help?)
 
 ## The Escalation Decision Matrix
@@ -31,6 +31,8 @@ Score the situation on four dimensions:
 | Account value | <EUR 10k ARR, non-strategic | EUR 10-50k ARR or moderate strategic value | >EUR 50k ARR or high strategic value (logo, reference, board-level) |
 | Time sensitivity | Can be addressed within normal cadence (1-2 weeks) | Needs resolution within days | Needs resolution today. Delay creates compounding damage |
 | CSM capability | You can resolve this with existing resources and authority | You need input or resources you do not have, but the issue is defined | The issue is beyond your expertise, authority, or access. You cannot resolve it alone |
+
+**Which date to use for time sensitivity:** the notice date (the last day the customer can give notice) if the contract has one and it has not passed, otherwise the renewal date. If the issue could affect the customer's decision to stay, it needs resolving before that date.
 
 **Decision logic:**
 
@@ -79,7 +81,7 @@ If both apply, escalate the same day. An override can raise the decision, never 
 ## Escalation Assessment: [Account Name]
 
 ### Situation
-[2-3 sentences: what is happening]
+[2-3 sentences: what is happening, with days to the notice date and the renewal]
 
 ### Scoring
 | Dimension | Score | Rationale |
