@@ -45,20 +45,20 @@ Score each dimension 1-5:
 | Stakeholder readiness | Decision-maker not engaged, no commercial relationship | Champion supportive, decision-maker aware but not engaged | Champion actively sponsoring, decision-maker engaged and budget-aware | 20% |
 | Health | At risk or declining | Healthy and stable | Strong and improving | 10% |
 
-**Composite readiness score** = weighted sum (1.0-5.0)
+**Composite readiness score** = weighted sum (1.00-5.00). Keep two decimal places and do not round before you classify.
 
 | Score | Classification | Meaning | Action |
 |-------|---------------|---------|--------|
-| 1.0-2.0 | Not ready | Focus on adoption and value realisation before commercial conversations | Deepen adoption. Build value evidence. Revisit in 60-90 days |
-| 2.1-3.0 | Developing | Signals exist but foundation is not strong enough for a commercial conversation | Strengthen the weakest dimension. Prepare the ground over the next 30-60 days |
-| 3.1-4.0 | Ready | Foundation is strong. Time to initiate the expansion conversation | Build the commercial case. Engage the decision-maker. Propose the expansion |
-| 4.1-5.0 | High confidence | Customer is essentially asking for expansion. Execution risk only | Act this week. The conversation is warm. Delaying risks losing momentum or timing |
+| 2.00 or below | Not ready | Focus on adoption and value realisation before commercial conversations | Deepen adoption. Build value evidence. Revisit in 60-90 days |
+| Above 2.00, up to 3.00 | Developing | Signals exist but foundation is not strong enough for a commercial conversation | Strengthen the weakest dimension. Prepare the ground over the next 30-60 days |
+| Above 3.00, up to 4.00 | Ready | Foundation is strong. Time to initiate the expansion conversation | Build the commercial case. Engage the decision-maker. Propose the expansion |
+| Above 4.00 | High confidence | Customer is essentially asking for expansion. Execution risk only | Act this week. The conversation is warm. Delaying risks losing momentum or timing |
 
 **If the customer has asked to buy, reply within 2 working days whatever the score.** The score then tells you what to cover in the conversation, not whether to have it. Use the call to understand the need and fill the weakest dimensions. If there is an open problem, raise it yourself and give its status before you discuss price.
 
 ## The Expansion Conversation Sequence
 
-When readiness score is 3.1+, or the customer has asked to buy:
+When the readiness score is above 3.00, or the customer has asked to buy:
 
 ### Step 1: Confirm the Need (Consultative, Not Sales)
 
@@ -106,7 +106,7 @@ Specific, tied to their timeline, with a clear next step.
 | Stakeholder readiness | [1-5] | [data] |
 | Health | [1-5] | [data] |
 
-### Composite: [X.X] -- [Classification]
+### Composite: [X.XX] -- [Classification]
 **Customer asked to buy:** [No / Yes, on [date]. Reply by [date, within 2 working days]]
 
 ### Blockers
