@@ -35,16 +35,16 @@ Score each account on 5 dimensions (1-5 scale):
 | Engagement gap | Active and responsive | Adequate but cooling | Dark or disengaged | 15% |
 | Strategic value | Standard account | Moderate (reference, logo) | High (board-level, marquee logo, major expansion) | 10% |
 
-**Priority score** = weighted sum (1.0-5.0)
+**Priority score** = weighted sum (1.00-5.00). Keep two decimal places and do not round before you classify.
 
 ### Priority Tiers
 
 | Score | Tier | Action | Time Allocation |
 |-------|------|--------|----------------|
-| 4.0-5.0 | Tier 1: Immediate | Act this week. These accounts have the highest combination of risk and value | 40% of available time |
-| 3.0-3.9 | Tier 2: Active | Act this month. Regular engagement, proactive management | 30% of available time |
-| 2.0-2.9 | Tier 3: Monitor | Standard cadence. Engage on schedule or on signal | 20% of available time |
-| 1.0-1.9 | Tier 4: Maintain | Light touch. Digital engagement. Engage only on trigger events | 10% of available time |
+| 4.00 or above | Tier 1: Immediate | Act this week. These accounts have the highest combination of risk and value | 40% of available time |
+| 3.00 or above, below 4.00 | Tier 2: Active | Act this month. Regular engagement, proactive management | 30% of available time |
+| 2.00 or above, below 3.00 | Tier 3: Monitor | Standard cadence. Engage on schedule or on signal | 20% of available time |
+| Below 2.00 | Tier 4: Maintain | Light touch. Digital engagement. Engage only on trigger events | 10% of available time |
 
 ## Prioritisation Overrides
 

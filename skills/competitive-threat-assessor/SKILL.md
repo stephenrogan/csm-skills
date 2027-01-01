@@ -43,14 +43,14 @@ Score each dimension on a 1-5 scale:
 
 **Decision date** = the notice date if the contract has one and it has not passed, otherwise the renewal date.
 
-**Composite threat score** = average of 6 dimensions.
+**Composite threat score** = average of 6 dimensions (1.00-5.00). Keep two decimal places and do not round before you classify.
 
 | Score | Classification | Interpretation |
 |-------|---------------|---------------|
-| 1.0-2.0 | Low | Monitor. The customer is not actively pursuing alternatives. Reinforce value proactively |
-| 2.1-3.0 | Moderate | Act within 2 weeks. Investigate the trigger, reinforce value, address the gap |
-| 3.1-4.0 | High | Act this week. Dedicated save strategy required. Consider executive engagement |
-| 4.1-5.0 | Critical | Act today. Executive involvement, commercial flexibility, and root cause intervention required |
+| 2.00 or below | Low | Monitor. The customer is not actively pursuing alternatives. Reinforce value proactively |
+| Above 2.00, up to 3.00 | Moderate | Act within 2 weeks. Investigate the trigger, reinforce value, address the gap |
+| Above 3.00, up to 4.00 | High | Act this week. Dedicated save strategy required. Consider executive engagement |
+| Above 4.00 | Critical | Act today. Executive involvement, commercial flexibility, and root cause intervention required |
 
 ### Step 2: Diagnose the Root Cause
 
