@@ -40,14 +40,14 @@ Score each dimension 1-5:
 | Competitive signals | None detected | Indirect signals | Active evaluation | 10% |
 | Commercial factors | No pricing concerns, clean history | Minor concerns raised | Active pricing objection or budget pressure | 10% |
 
-**Composite risk score** = weighted sum (1.0-5.0)
+**Composite risk score** = weighted sum (1.00-5.00). Keep two decimal places and do not round before you classify.
 
 | Score | Classification | Meaning | Action Urgency |
 |-------|---------------|---------|---------------|
-| 1.0-2.0 | Low risk | Renewal is expected. Standard process | Prepare value summary. Standard renewal conversation |
-| 2.1-3.0 | Moderate risk | Some vulnerability. Not in danger but not certain | Proactive outreach. Address specific risk factors. Engage within 2 weeks |
-| 3.1-4.0 | High risk | Renewal is uncertain. Specific intervention needed | Act this week. Build a dedicated save/retention plan |
-| 4.1-5.0 | Critical risk | Renewal is unlikely without significant intervention | Act today. Executive engagement. Commercial flexibility. All-hands retention effort |
+| 2.00 or below | Low risk | Renewal is expected. Standard process | Prepare value summary. Standard renewal conversation |
+| Above 2.00, up to 3.00 | Moderate risk | Some vulnerability. Not in danger but not certain | Proactive outreach. Address specific risk factors. Engage within 2 weeks |
+| Above 3.00, up to 4.00 | High risk | Renewal is uncertain. Specific intervention needed | Act this week. Build a dedicated save/retention plan |
+| Above 4.00 | Critical risk | Renewal is unlikely without significant intervention | Act today. Executive engagement. Commercial flexibility. All-hands retention effort |
 
 ### Adjust for Time
 
@@ -89,7 +89,7 @@ The composite score tells you overall risk. The dimension scores tell you where 
 | Competitive signals | [1-5] | [specific data] |
 | Commercial factors | [1-5] | [specific data] |
 
-### Composite Score: [X.X] -- [Classification]
+### Composite Score: [X.XX] -- [Classification]
 
 ### Primary Risk Driver
 [Dimension]: [Why this is the biggest risk, with evidence]
@@ -98,7 +98,7 @@ The composite score tells you overall risk. The dimension scores tell you where 
 [Specific actions to address the primary risk driver, with timeline]
 
 ### Renewal Forecast
-Probability: [%] (CSM assessment)
+Probability: [the CSM's own %, or "CSM to set". The score does not convert to a percentage]
 Confidence in forecast: [H/M/L]
 Best case: [outcome]
 Worst case: [outcome]
